@@ -924,7 +924,7 @@ ui <- fluidPage(
     )
   ),
 
-  julspecial(figur = "gang_portfolj")
+  sasongspynt(app_namn = "ftg_arbst_scb")
 )
 
 # ── Server ──────────────────────────────────────────────────────────────────
